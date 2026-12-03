@@ -1,0 +1,16 @@
+{
+	"BuildId": "55116800",
+	"Modules": 
+	{
+		"Convai": "UnrealEditor-Convai.dll",
+		"ConvaiAnimGraph": "UnrealEditor-ConvaiAnimGraph.dll",
+		"ConvaiAvatarStudioEditor": "UnrealEditor-ConvaiAvatarStudioEditor.dll",
+		"ConvaiCloudProjectsEditor": "UnrealEditor-ConvaiCloudProjectsEditor.dll",
+		"ConvaiEditor": "UnrealEditor-ConvaiEditor.dll",
+		"ConvaiPSAudioCapture": "UnrealEditor-ConvaiPSAudioCapture.dll",
+		"ConvaiSceneTagging": "UnrealEditor-ConvaiSceneTagging.dll",
+		"ConvaiSceneTaggingEditor": "UnrealEditor-ConvaiSceneTaggingEditor.dll",
+		"ConvaiToolset": "UnrealEditor-ConvaiToolset.dll",
+		"ConvaiVisionBase": "UnrealEditor-ConvaiVisionBase.dll"
+	}
+}

@@ -1,0 +1,27 @@
+# Unreal Engine generated folders (rebuilt automatically when the project opens)
+/Intermediate/
+/Saved/
+/DerivedDataCache/
+/Binaries/
+/Build/
+/.vs/
+/.idea/
+*.sln
+*.suo
+*.VC.db
+*.opensdf
+
+# Plugin build intermediates (keep plugin Binaries so the project opens without compiling)
+/Plugins/*/Intermediate/
+/Plugins/*/Saved/
+
+# Debug symbols (large, not needed to run the editor)
+*.pdb
+
+# Local backups
+*.bak
+*.bak_before_mcp
+MimicVR.uproject.bak*
+
+# Third-party marketplace content kept out of the public repository
+/Content/MimicPro/
